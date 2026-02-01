@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Muhammad David Yandre</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#" class="logo">Portofolio</a>
+    <i class="bx bx-menu" id="menu-icon"></i>
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HOME SECTION -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hello, It's Me</h3>
+      <h1>Muhammad David Yandre</h1>
+      <h3>And I'm a <span class="multiple-text"></span></h3>
+      <p>
+        Assalamu'alaykum Warohmatullahi Wabarokaatuh 👋
+        Perkenalkan, saya <b>Muhammad David Yandre</b> — mentor Coding Kids di <b>MI MIT Saqu Imam Malik Lahat</b>.
+        Saya berfokus membimbing siswa dalam belajar dasar-dasar pemrograman dengan media <b>Scratch</b> dan
+        memperkenalkan logika berpikir komputasional sejak dini.
+        Selain itu, saya juga seorang <b>mobile developer</b> yang menggunakan <b>React Native</b> dan <b>TypeScript</b>
+        untuk membangun aplikasi modern.
+      </p>
+      <div class="social-media">
+        <a href="https://www.facebook.com/bang.freddoms"><i class="bx bxl-facebook"></i></a>
+        <a href="https://twitter.com/DavidYandre"><i class="bx bxl-twitter"></i></a>
+        <a href="https://www.instagram.com/mhd_david_yandre/"><i class="bx bxl-instagram-alt"></i></a>
+        <a href="https://www.linkedin.com/in/muhammad-david-yandre-58a340279/"><i class="bx bxl-linkedin"></i></a>
+      </div>
+      <a href="#" class="btn">Download CV</a>
+    </div>
+    <div class="home-img">
+      <img src="image/david.jpg" alt="David" />
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="image/david.png" alt="David" />
+    </div>
+    <div class="about-content">
+      <h2 class="heading">About <span>Me</span></h2>
+      <h3>Mentor Coding Kids & Mobile Developer</h3>
+      <p>
+        Saya seorang mentor Coding Kids di MI MIT Saqu Imam Malik Lahat, tempat saya mengajar anak-anak dasar logika
+        pemrograman dengan cara yang menyenangkan dan interaktif.
+        Saya percaya bahwa belajar coding sejak dini akan membentuk generasi kreatif dan berpikir logis.
+        Di luar kegiatan mengajar, saya juga mengembangkan aplikasi mobile menggunakan <b>React Native</b> dan
+        <b>TypeScript</b>, serta tertarik pada dunia pendidikan berbasis teknologi.
+      </p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services" id="services">
+    <h2 class="heading">My <span>Services</span></h2>
+    <div class="services-container">
+      <div class="services-box">
+        <i class="bx bx-code-alt"></i>
+        <h3>Mobile App Development</h3>
+        <p>
+          Pembuatan aplikasi mobile berbasis React Native dengan desain modern dan performa cepat.
+        </p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+      <div class="services-box">
+        <i class="bx bx-laptop"></i>
+        <h3>Mentoring Coding Kids</h3>
+        <p>
+          Mengajarkan anak-anak logika pemrograman dan kreativitas menggunakan Scratch di MIT Saqu Imam Malik Lahat.
+        </p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+      <div class="services-box">
+        <i class="bx bxs-brain"></i>
+        <h3>Tech Education</h3>
+        <p>
+          Memberi pelatihan dasar teknologi dan pengenalan AI serta pemrograman visual untuk pelajar SD .
+        </p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO SECTION -->
+  <section class="portfolio" id="portfolio">
+    <h2 class="heading">Latest <span>Projects</span></h2>
+    <div class="portfolio-container">
+      <div class="portfolio-box">
+        <img src="image/image6.jpeg" alt="Scratch Project" />
+        <div class="portfolio-layer">
+          <h4>Scratch Kids Project</h4>
+          <p>Proyek sederhana hasil karya siswa Coding Kids MIT Saqu Imam Malik Lahat.</p>
+          <a href="#"><i class="bx bx-link-external"></i></a>
+        </div>
+      </div>
+      <div class="portfolio-box">
+        <img src="image/image1.jpeg" alt="Mobile App" />
+        <div class="portfolio-layer">
+          <h4>Mobile App</h4>
+          <p>Aplikasi mobile berbasis React Native dan TypeScript buatan saya untuk pembelajaran Islami.</p>
+          <a href="#"><i class="bx bx-link-external"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me!</span></h2>
+    <form action="#">
+      <div class="input-box">
+        <input type="text" placeholder="Full Name" />
+        <input type="email" placeholder="Email Address" />
+      </div>
+      <div class="input-box">
+        <input type="number" placeholder="Mobile Number" />
+        <input type="text" placeholder="Email Subject" />
+      </div>
+      <textarea cols="30" rows="10" placeholder="Your Message"></textarea>
+      <input type="submit" value="Send Message" class="btn" />
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-text">
+      <p>Copyright &copy; 2025 by Muhammad David Yandre | All Rights Reserved.</p>
+    </div>
+    <div class="footer-iconTop">
+      <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+    </div>
+  </footer>
+
+  <!-- JS LINKS -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
+<!-- Assalamu'alaykum Warohmatullahi Wabarokaatuh -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello Much How Are You</title>
+</head>
+
+
+<body>
+
+</body>
+
+</html>
